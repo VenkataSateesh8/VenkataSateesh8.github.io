@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Venkata Sateesh — Python Developer, AI/ML and Data Science portfolio.">
+  <meta name="description" content="Venkata Sateesh — Python developer focused on AI/ML, GPU computing and practical software projects.">
   <title>Venkata Sateesh | Python & AI/ML Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,15 +25,15 @@
       <div class="hero-copy">
         <div class="eyebrow"><span class="status-dot"></span> OPEN TO OPPORTUNITIES <span class="eyebrow-line"></span> HYDERABAD, INDIA</div>
         <h1>Hi, I'm <span class="gradient-text">Venkata<br class="desktop-break"> Sateesh.</span></h1>
-        <h2>Python Developer <span class="muted">·</span> AI/ML <span class="muted">·</span> Data Science</h2>
-        <p class="hero-description">I build practical applications and explore intelligent systems using Python, machine learning, data and software engineering.</p>
+        <h2>Python Developer <span class="muted">·</span> AI/ML <span class="muted">·</span> GPU Computing</h2>
+        <p class="hero-description">I build Python applications and AI-driven tools, with a growing focus on GPU computing, kernel optimization and reliable software.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#projects">Explore my work <span>↘</span></a>
           <a class="button button-ghost" href="#contact">Get in touch <span>↗</span></a>
         </div>
         <div class="social-links">
           <a href="https://github.com/VenkataSateesh8" target="_blank" rel="noreferrer">GitHub ↗</a>
-          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗ <small>(add your profile URL)</small></a>
+          <a href="https://www.linkedin.com/in/venkata-sateesh-c-26a518290/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
         </div>
       </div>
       <div class="hero-card">
@@ -61,8 +61,8 @@
       <div class="about-grid">
         <div class="about-main">
           <p class="large-copy">I'm a developer interested in building useful software with <strong>Python, AI and machine learning.</strong></p>
-          <p>My hands-on work spans machine learning projects, natural language processing, SQL database development and GPU kernel experimentation. I enjoy learning by building, testing ideas and improving solutions through practical work.</p>
-          <p>I'm currently focused on strengthening my engineering skills and creating projects that demonstrate how technology can solve real-world problems.</p>
+          <p>My hands-on work includes Python development, machine learning, natural language processing, SQL database design and an autonomous GPU-kernel engineering project. I enjoy building systems, testing their outputs and improving them through measurable feedback.</p>
+          <p>I'm currently focused on Python, AI/ML engineering and GPU programming, while continuing to strengthen my software development fundamentals.</p>
         </div>
         <div class="about-facts">
           <div class="fact"><span class="fact-number">01</span><div><strong>Based in</strong><p>Hyderabad, India</p></div></div>
@@ -88,19 +88,31 @@
 
     <section class="section-wrap section-block" id="projects">
       <div class="section-label">03 / SELECTED WORK</div>
-      <div class="section-heading-row"><h2>Things I've <span class="gradient-text">built.</span></h2><p class="section-intro">A selection of projects covering AI/ML, GPU computing and database development.</p></div>
+      <div class="section-heading-row"><h2>Things I've <span class="gradient-text">built.</span></h2><p class="section-intro">A focused selection of projects in GPU computing, NLP and database development.</p></div>
       <div class="project-list">
         <article class="project-card featured-project">
-          <div class="project-index">01</div><div class="project-content"><div class="project-meta"><span>GPU COMPUTING</span><span>FLAGSHIP PROJECT</span></div><h3>Autonomous GPU Kernel Engineer</h3><p>An agent-driven workflow for generating GPU kernels, checking correctness and benchmarking candidate implementations. Built around Python and Triton, with a focus on finding and retaining better-performing kernels.</p><div class="tags"><span>Python</span><span>Triton</span><span>GPU</span><span>Benchmarking</span></div><a class="project-link" href="https://github.com/VenkataSateesh8/Autonomous-GPU-Kernel" target="_blank" rel="noreferrer">View repository <span>↗</span></a></div><div class="project-art art-gpu"><div class="art-grid"></div><span>GPU<br>KERNEL<br><b>LAB</b></span></div>
+          <div class="project-index">01</div>
+          <div class="project-content">
+            <div class="project-meta"><span>GPU COMPUTING / AI AGENTS</span><span>FLAGSHIP PROJECT</span></div>
+            <h3>Autonomous GPU Kernel Engineer</h3>
+            <p>An interactive Streamlit agent that generates candidate GPU kernels for vector addition, SAXPY, ReLU, sigmoid, GELU, sum reduction, row-wise softmax and matrix multiplication. It checks candidates against a trusted reference, benchmarks them against the current best and saves verified improvements. Generation can use an offline strategy library or LLM providers such as Groq, Claude and OpenAI-compatible APIs.</p>
+            <div class="project-highlights">
+              <div><strong>8 operations</strong><span>Vector, activation, reduction, softmax and matrix operations</span></div>
+              <div><strong>3 execution paths</strong><span>Triton GPU, CUDA C GPU and NumPy CPU emulation</span></div>
+              <div><strong>Correctness gate</strong><span>Multiple test shapes plus stress cases before benchmarking</span></div>
+              <div><strong>1% improvement rule</strong><span>Only correct candidates at least 1% faster replace the stored best</span></div>
+            </div>
+            <div class="tags"><span>Python</span><span>PyTorch</span><span>Triton</span><span>CUDA C</span><span>Streamlit</span><span>Groq / LLMs</span></div>
+            <p class="project-note">Validation note: the repository documents 36 automated tests and 147 Triton templates compiling for Tesla T4 (sm_75) with correctness checked in Triton's CPU interpreter. Physical-GPU timing and numerical behaviour are still listed as not verified.</p>
+            <a class="project-link" href="https://github.com/VenkataSateesh8/Autonomous-GPU-Kernel" target="_blank" rel="noreferrer">View repository <span>↗</span></a>
+          </div>
+          <div class="project-art art-gpu"><div class="art-grid"></div><span>GPU<br>KERNEL<br><b>AGENT</b></span></div>
         </article>
         <article class="project-card">
-          <div class="project-index">02</div><div class="project-content"><div class="project-meta"><span>MACHINE LEARNING</span></div><h3>Cardiovascular Disease Prediction</h3><p>A machine learning project focused on predicting cardiovascular disease from structured data. Developed during my AI/ML internship at ZeoMinds IT Solutions.</p><div class="tags"><span>Python</span><span>Machine Learning</span><span>Scikit-learn</span></div><a class="project-link" href="https://github.com/VenkataSateesh8/Cardiovascular-Disease-Prediction-Using-Machine-Learning" target="_blank" rel="noreferrer">View repository <span>↗</span></a></div><div class="project-art art-heart">♡<small>ML / PREDICTION</small></div>
+          <div class="project-index">02</div><div class="project-content"><div class="project-meta"><span>NLP / TEXT CLASSIFICATION</span></div><h3>Restaurant Review Sentiment Analysis</h3><p>Classifies restaurant reviews into positive and negative sentiment using text preprocessing and machine learning. Linear SVC achieved 78% accuracy; Random Forest achieved 74.5% in the reported experiment.</p><div class="tags"><span>Python</span><span>NLP</span><span>Scikit-learn</span></div><a class="project-link" href="https://github.com/VenkataSateesh8/Sentiment-Analysis-on-Restaurant-Reviews" target="_blank" rel="noreferrer">View repository <span>↗</span></a></div><div class="project-art art-sentiment"><span>☺</span><span>◡</span><small>TEXT → INSIGHT</small></div>
         </article>
         <article class="project-card">
-          <div class="project-index">03</div><div class="project-content"><div class="project-meta"><span>NLP / TEXT CLASSIFICATION</span></div><h3>Restaurant Review Sentiment Analysis</h3><p>Classifies restaurant reviews into positive and negative sentiment using text preprocessing and machine learning. Linear SVC achieved 78% accuracy; Random Forest achieved 74.5% in the reported experiment.</p><div class="tags"><span>Python</span><span>NLP</span><span>Scikit-learn</span></div><a class="project-link" href="https://github.com/VenkataSateesh8/Sentiment-Analysis-on-Restaurant-Reviews" target="_blank" rel="noreferrer">View repository <span>↗</span></a></div><div class="project-art art-sentiment"><span>☺</span><span>◡</span><small>TEXT → INSIGHT</small></div>
-        </article>
-        <article class="project-card">
-          <div class="project-index">04</div><div class="project-content"><div class="project-meta"><span>DATABASE DEVELOPMENT</span></div><h3>Grocery Store Database Management System</h3><p>A MySQL database project demonstrating relational database design and SQL operations for grocery store management.</p><div class="tags"><span>SQL</span><span>MySQL</span><span>Database Design</span></div><a class="project-link" href="https://github.com/VenkataSateesh8/Grocery-Store-Database-Management-System" target="_blank" rel="noreferrer">View repository <span>↗</span></a></div><div class="project-art art-database"><span>▦</span><small>DATA / TABLES / SQL</small></div>
+          <div class="project-index">03</div><div class="project-content"><div class="project-meta"><span>DATABASE DEVELOPMENT</span></div><h3>Grocery Store Database Management System</h3><p>A MySQL database project demonstrating relational database design and SQL operations for grocery store management.</p><div class="tags"><span>SQL</span><span>MySQL</span><span>Database Design</span></div><a class="project-link" href="https://github.com/VenkataSateesh8/Grocery-Store-Database-Management-System" target="_blank" rel="noreferrer">View repository <span>↗</span></a></div><div class="project-art art-database"><span>▦</span><small>DATA / TABLES / SQL</small></div>
         </article>
       </div>
     </section>
@@ -109,10 +121,10 @@
       <div class="section-label">04 / EXPERIENCE & LEARNING</div>
       <div class="section-heading-row"><h2>Where I've <span class="gradient-text">grown.</span></h2><p class="section-intro">Internships and training that shaped my technical foundation.</p></div>
       <div class="timeline">
-        <div class="timeline-item"><span class="timeline-dot"></span><div class="timeline-date">MAR 2026 — AUG 2026</div><div class="timeline-body"><h3>AI/ML Intern <span>· ZeoMinds IT Solutions</span></h3><p>Worked on AI/ML development, including a cardiovascular disease prediction project.</p></div></div>
+        <div class="timeline-item"><span class="timeline-dot"></span><div class="timeline-date">MAR 2026 — AUG 2026</div><div class="timeline-body"><h3>AI/ML Intern <span>· ZeoMinds IT Solutions</span></h3><p>Gained practical experience in AI/ML development and applied problem-solving as part of an internship team.</p></div></div>
         <div class="timeline-item"><span class="timeline-dot"></span><div class="timeline-date">2025</div><div class="timeline-body"><h3>Data Science Training <span>· Innomatics Research Labs</span></h3><p>Training and practical learning in data science workflows, followed by data analytics learning.</p></div></div>
         <div class="timeline-item"><span class="timeline-dot"></span><div class="timeline-date">AUG — SEP 2023</div><div class="timeline-body"><h3>AI/ML Intern <span>· IBM SkillsBuild / Edunet</span></h3><p>AI/ML training, job-readiness learning and project-based work.</p></div></div>
-        <div class="timeline-item"><span class="timeline-dot"></span><div class="timeline-date">FEB — MAY 2023</div><div class="timeline-body"><h3>Emerging Technologies Trainee <span>· SAP Code Unnati</span></h3><p>Exposure to AI, machine learning, IoT and ERP concepts, including a team liver disease prediction project.</p></div></div>
+        <div class="timeline-item"><span class="timeline-dot"></span><div class="timeline-date">FEB — MAY 2023</div><div class="timeline-body"><h3>Emerging Technologies Trainee <span>· SAP Code Unnati</span></h3><p>Training in emerging technologies, including AI, machine learning, IoT and ERP concepts.</p></div></div>
       </div>
       <div class="education-strip"><div><span class="mini-label">EDUCATION</span><h3>B.Tech in Computer Science & Engineering</h3><p>Parul University · 2024</p></div><span class="education-mark">B.TECH<br><b>CSE</b></span></div>
     </section>
@@ -122,7 +134,7 @@
         <div class="section-label">05 / CONTACT</div>
         <h2>Have a project or<br>opportunity in <span class="gradient-text">mind?</span></h2>
         <p>I'm interested in connecting with teams working on Python, AI/ML and software development.</p>
-        <div class="contact-actions"><a class="button button-primary" href="mailto:cvenkatasateesh8171@gmail.com">Email me <span>↗</span></a><a class="button button-ghost" href="https://github.com/VenkataSateesh8" target="_blank" rel="noreferrer">GitHub <span>↗</span></a></div>
+        <div class="contact-actions"><a class="button button-primary" href="mailto:cvenkatasateesh8171@gmail.com">Email me <span>↗</span></a><a class="button button-ghost" href="https://www.linkedin.com/in/venkata-sateesh-c-26a518290/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a><a class="button button-ghost" href="https://github.com/VenkataSateesh8" target="_blank" rel="noreferrer">GitHub <span>↗</span></a></div>
         <div class="contact-bottom"><span>HYDERABAD, INDIA</span><span>© <span id="year"></span> VENKATA SATEESH</span><a href="#home">BACK TO TOP ↑</a></div>
       </div>
     </section>
